@@ -1,0 +1,1356 @@
+{
+ "base_url": "https://obdonkoh.github.io/tmt-hub-audio/",
+ "welcome_note": "welcome-note-obed.mp3",
+ "clips": [
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 1,
+   "twi": "Pàpá",
+   "english": "father",
+   "file": "a1/w1/01-father.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 2,
+   "twi": "Pàpà",
+   "english": "fan",
+   "file": "a1/w1/02-fan.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 3,
+   "twi": "Pápá",
+   "english": "good / well",
+   "file": "a1/w1/03-good-well.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 4,
+   "twi": "má",
+   "english": "mother",
+   "file": "a1/w1/04-mother.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 5,
+   "twi": "mà",
+   "english": "give",
+   "file": "a1/w1/05-give.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 6,
+   "twi": "ká",
+   "english": "bite",
+   "file": "a1/w1/06-bite.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 7,
+   "twi": "kà",
+   "english": "speak",
+   "file": "a1/w1/07-speak.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 8,
+   "twi": "tó",
+   "english": "throw",
+   "file": "a1/w1/08-throw.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 9,
+   "twi": "tò",
+   "english": "buy",
+   "file": "a1/w1/09-buy.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 10,
+   "twi": "Me din de…",
+   "english": "My name is…",
+   "file": "a1/w1/10-my-name-is.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 11,
+   "twi": "Mete ase kakra",
+   "english": "I understand a little",
+   "file": "a1/w1/11-i-understand-a-little.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 1,
+   "order": 12,
+   "twi": "M'ani agye sɛ yɛahyia",
+   "english": "I'm happy we've met",
+   "file": "a1/w1/12-i-m-happy-we-ve-met.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 1,
+   "twi": "Wo ho te sɛn?",
+   "english": "How are you?",
+   "file": "a1/w2/01-how-are-you.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 2,
+   "twi": "Me ho yɛ",
+   "english": "I'm fine",
+   "file": "a1/w2/02-i-m-fine.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 3,
+   "twi": "Na wo nso ɛ?",
+   "english": "What about you?",
+   "file": "a1/w2/03-what-about-you.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 4,
+   "twi": "Medaase",
+   "english": "Thank you",
+   "file": "a1/w2/04-thank-you.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 5,
+   "twi": "Yoo",
+   "english": "Okay / alright",
+   "file": "a1/w2/05-okay-alright.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 6,
+   "twi": "Deɛ mereka no, wote ase?",
+   "english": "Do you understand what I am saying?",
+   "file": "a1/w2/06-do-you-understand-what-i-am-saying.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 7,
+   "twi": "Mente aseɛ",
+   "english": "I don't understand",
+   "file": "a1/w2/07-i-don-t-understand.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 8,
+   "twi": "Mepa wo kyew",
+   "english": "Please",
+   "file": "a1/w2/08-please.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 2,
+   "order": 9,
+   "twi": "Ka bio",
+   "english": "Say it again",
+   "file": "a1/w2/09-say-it-again.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 1,
+   "twi": "Aane",
+   "english": "Yes",
+   "file": "a1/w3/01-yes.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 2,
+   "twi": "Daabi",
+   "english": "No",
+   "file": "a1/w3/02-no.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 3,
+   "twi": "Bra",
+   "english": "Come",
+   "file": "a1/w3/03-come.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 4,
+   "twi": "Kɔ",
+   "english": "Go",
+   "file": "a1/w3/04-go.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 5,
+   "twi": "Hwɛ",
+   "english": "Look",
+   "file": "a1/w3/05-look.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 6,
+   "twi": "Medɔ wo",
+   "english": "I love you",
+   "file": "a1/w3/06-i-love-you.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 7,
+   "twi": "Ɛkɔm de me",
+   "english": "I'm hungry",
+   "file": "a1/w3/07-i-m-hungry.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 8,
+   "twi": "Ma me…",
+   "english": "Give me…",
+   "file": "a1/w3/08-give-me.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 9,
+   "twi": "Me pɛ…",
+   "english": "I like…",
+   "file": "a1/w3/09-i-like.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 10,
+   "twi": "Me mpɛ",
+   "english": "I don't like",
+   "file": "a1/w3/10-i-don-t-like.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 11,
+   "twi": "Dɛn na wopɛ?",
+   "english": "What do you want?",
+   "file": "a1/w3/11-what-do-you-want.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 3,
+   "order": 12,
+   "twi": "Ma mei",
+   "english": "I am full",
+   "file": "a1/w3/12-i-am-full.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 4,
+   "order": 1,
+   "twi": "Ɛyɛ sɛn?",
+   "english": "How much is it? (polite request tone)",
+   "file": "a1/w4/01-how-much-is-it-polite-request-tone.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 4,
+   "order": 2,
+   "twi": "Ne boɔ yɛ den",
+   "english": "It's expensive",
+   "file": "a1/w4/02-it-s-expensive.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 4,
+   "order": 3,
+   "twi": "Eyɛ foɔ",
+   "english": "It's cheap",
+   "file": "a1/w4/03-it-s-cheap.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 4,
+   "order": 4,
+   "twi": "Sika",
+   "english": "Money",
+   "file": "a1/w4/04-money.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 4,
+   "order": 5,
+   "twi": "Te so kakra",
+   "english": "Reduce it a little",
+   "file": "a1/w4/05-reduce-it-a-little.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 4,
+   "order": 6,
+   "twi": "Afei na wokasa!",
+   "english": "Now you're talking!",
+   "file": "a1/w4/06-now-you-re-talking.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 1,
+   "twi": "Papa",
+   "english": "Father",
+   "file": "a1/w5/01-father.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 2,
+   "twi": "Maame",
+   "english": "Mother",
+   "file": "a1/w5/02-mother.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 3,
+   "twi": "Awofo",
+   "english": "Parents",
+   "file": "a1/w5/03-parents.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 4,
+   "twi": "Onua baa",
+   "english": "Sister",
+   "file": "a1/w5/04-sister.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 5,
+   "twi": "Onua barima",
+   "english": "Brother",
+   "file": "a1/w5/05-brother.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 6,
+   "twi": "Ba",
+   "english": "Child",
+   "file": "a1/w5/06-child.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 7,
+   "twi": "Mma",
+   "english": "Children",
+   "file": "a1/w5/07-children.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 8,
+   "twi": "Ketewa",
+   "english": "Small",
+   "file": "a1/w5/08-small.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 9,
+   "twi": "Kɛse",
+   "english": "Big",
+   "file": "a1/w5/09-big.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 10,
+   "twi": "Ɔtia",
+   "english": "Short",
+   "file": "a1/w5/10-short.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 11,
+   "twi": "Ɔware",
+   "english": "Tall",
+   "file": "a1/w5/11-tall.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 12,
+   "twi": "Ɔyɛ fɛ",
+   "english": "Beautiful / Handsome",
+   "file": "a1/w5/12-beautiful-handsome.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 5,
+   "order": 13,
+   "twi": "Ɔyɛ serew",
+   "english": "Funny",
+   "file": "a1/w5/13-funny.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 6,
+   "order": 1,
+   "twi": "Eni / Na",
+   "english": "And",
+   "file": "a1/w6/01-and.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 6,
+   "order": 2,
+   "twi": "Nso",
+   "english": "Also",
+   "file": "a1/w6/02-also.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 6,
+   "order": 3,
+   "twi": "Nanso",
+   "english": "But",
+   "file": "a1/w6/03-but.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 6,
+   "order": 4,
+   "twi": "Enti",
+   "english": "So / Therefore",
+   "file": "a1/w6/04-so-therefore.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 6,
+   "order": 5,
+   "twi": "Afei",
+   "english": "Then / next",
+   "file": "a1/w6/05-then-next.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 7,
+   "order": 1,
+   "twi": "Breda",
+   "english": "Bro / Brother / Friend",
+   "file": "a1/w7/01-bro-brother-friend.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 7,
+   "order": 2,
+   "twi": "Borga",
+   "english": "Someone living abroad",
+   "file": "a1/w7/02-someone-living-abroad.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 7,
+   "order": 3,
+   "twi": "Chairman",
+   "english": "Boss / Respected person",
+   "file": "a1/w7/03-boss-respected-person.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 7,
+   "order": 4,
+   "twi": "Chale",
+   "english": "Friend / Bro",
+   "file": "a1/w7/04-friend-bro.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 7,
+   "order": 5,
+   "twi": "Massa",
+   "english": "Sir / Boss",
+   "file": "a1/w7/05-sir-boss.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 7,
+   "order": 6,
+   "twi": "Obolo",
+   "english": "Big bodied",
+   "file": "a1/w7/06-big-bodied.mp3"
+  },
+  {
+   "programme": "nynt",
+   "level": "a1",
+   "week": 7,
+   "order": 7,
+   "twi": "Too known",
+   "english": "A know it all",
+   "file": "a1/w7/07-a-know-it-all.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 1,
+   "twi": "Efisɛ",
+   "english": "Because",
+   "file": "a2/w1/01-because.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 2,
+   "twi": "Nanso",
+   "english": "But",
+   "file": "a2/w1/02-but.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 3,
+   "twi": "Enti",
+   "english": "That's why",
+   "file": "a2/w1/03-that-s-why.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 4,
+   "twi": "Me susu sɛ…",
+   "english": "I think that…",
+   "file": "a2/w1/04-i-think-that.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 5,
+   "twi": "Me adwene mu…",
+   "english": "In my opinion",
+   "file": "a2/w1/05-in-my-opinion.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 6,
+   "twi": "Me pɛ … sen…",
+   "english": "I prefer",
+   "file": "a2/w1/06-i-prefer.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 7,
+   "twi": "Ɛyɛ sɛ",
+   "english": "It's better",
+   "file": "a2/w1/07-it-s-better.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 8,
+   "twi": "Nokwasɛm",
+   "english": "Honestly",
+   "file": "a2/w1/08-honestly.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 9,
+   "twi": "Ampa?",
+   "english": "Really?",
+   "file": "a2/w1/09-really.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 1,
+   "order": 10,
+   "twi": "Ɛyɛ nokore",
+   "english": "That's true",
+   "file": "a2/w1/10-that-s-true.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 1,
+   "twi": "Anigye",
+   "english": "Happy",
+   "file": "a2/w2/01-happy.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 2,
+   "twi": "Kɛseɛ",
+   "english": "Big",
+   "file": "a2/w2/02-big.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 3,
+   "twi": "Ketewa",
+   "english": "Small",
+   "file": "a2/w2/03-small.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 4,
+   "twi": "Ɛwɔ…",
+   "english": "It has",
+   "file": "a2/w2/04-it-has.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 5,
+   "twi": "Bɛn",
+   "english": "Near / Close",
+   "file": "a2/w2/05-near-close.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 6,
+   "twi": "Akyirikyiri",
+   "english": "Far",
+   "file": "a2/w2/06-far.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 7,
+   "twi": "Ɛyɛ dede",
+   "english": "It's noisy",
+   "file": "a2/w2/07-it-s-noisy.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 8,
+   "twi": "Ɛte sɛ…",
+   "english": "It is like",
+   "file": "a2/w2/08-it-is-like.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 9,
+   "twi": "Fɛfɛ",
+   "english": "Beautiful / Pretty",
+   "file": "a2/w2/09-beautiful-pretty.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 10,
+   "twi": "Ɛhomee",
+   "english": "Quiet",
+   "file": "a2/w2/10-quiet.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 11,
+   "twi": "…sen…",
+   "english": "Compared to",
+   "file": "a2/w2/11-compared-to.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 12,
+   "twi": "Tenten",
+   "english": "Tall",
+   "file": "a2/w2/12-tall.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 2,
+   "order": 13,
+   "twi": "Tia",
+   "english": "Short",
+   "file": "a2/w2/13-short.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 1,
+   "twi": "Nnawɔtwe a atwam no",
+   "english": "Last week",
+   "file": "a2/w3/01-last-week.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 2,
+   "twi": "Enti",
+   "english": "That's why / So",
+   "file": "a2/w3/02-that-s-why-so.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 3,
+   "twi": "Mpofirim",
+   "english": "Suddenly",
+   "file": "a2/w3/03-suddenly.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 4,
+   "twi": "Tete…",
+   "english": "A long time ago",
+   "file": "a2/w3/04-a-long-time-ago.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 5,
+   "twi": "Ɛnnɛ",
+   "english": "Today",
+   "file": "a2/w3/05-today.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 6,
+   "twi": "Akyire no",
+   "english": "After that",
+   "file": "a2/w3/06-after-that.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 7,
+   "twi": "Ɛno akyire",
+   "english": "Then",
+   "file": "a2/w3/07-then.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 8,
+   "twi": "Ɛbae sɛ…",
+   "english": "It happened that / it turned out that",
+   "file": "a2/w3/08-it-happened-that-it-turned-out-that.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 9,
+   "twi": "Saa na ɛteɛ",
+   "english": "That's how it is",
+   "file": "a2/w3/09-that-s-how-it-is.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 10,
+   "twi": "Ɛnnora",
+   "english": "Yesterday",
+   "file": "a2/w3/10-yesterday.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 3,
+   "order": 11,
+   "twi": "Kan",
+   "english": "First",
+   "file": "a2/w3/11-first.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 4,
+   "order": 1,
+   "twi": "Ɛyɛ nokore nanso",
+   "english": "That's true but…",
+   "file": "a2/w4/01-that-s-true-but.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 4,
+   "order": 2,
+   "twi": "Me gusuaa dwene sɛ",
+   "english": "I still think…",
+   "file": "a2/w4/02-i-still-think.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 4,
+   "order": 3,
+   "twi": "Mengyentumu koraa",
+   "english": "I completely disagree",
+   "file": "a2/w4/03-i-completely-disagree.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 4,
+   "order": 4,
+   "twi": "Megyetumu",
+   "english": "I disagree",
+   "file": "a2/w4/04-i-disagree.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 4,
+   "order": 5,
+   "twi": "Me hu no sɛ ɛnyɛ saa",
+   "english": "I see it differently",
+   "file": "a2/w4/05-i-see-it-differently.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 5,
+   "order": 1,
+   "twi": "Asomdwoe",
+   "english": "Peace",
+   "file": "a2/w5/01-peace.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 5,
+   "order": 2,
+   "twi": "Anigyeɛ",
+   "english": "Happiness",
+   "file": "a2/w5/02-happiness.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 5,
+   "order": 3,
+   "twi": "Adwendwen",
+   "english": "Thinking",
+   "file": "a2/w5/03-thinking.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 5,
+   "order": 4,
+   "twi": "Nyam",
+   "english": "Blend",
+   "file": "a2/w5/04-blend.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 5,
+   "order": 5,
+   "twi": "Kyɛnse",
+   "english": "Bowl",
+   "file": "a2/w5/05-bowl.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 5,
+   "order": 6,
+   "twi": "Nkukuo",
+   "english": "Pot",
+   "file": "a2/w5/06-pot.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 6,
+   "order": 1,
+   "twi": "Nua kumaa",
+   "english": "Younger sibling",
+   "file": "a2/w6/01-younger-sibling.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 6,
+   "order": 2,
+   "twi": "Nana baa",
+   "english": "Grandmother",
+   "file": "a2/w6/02-grandmother.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 6,
+   "order": 3,
+   "twi": "Sewaa",
+   "english": "Auntie",
+   "file": "a2/w6/03-auntie.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 6,
+   "order": 4,
+   "twi": "Ɔwɔ ayamyeɛ",
+   "english": "Kind / Gentle",
+   "file": "a2/w6/04-kind-gentle.mp3"
+  },
+  {
+   "programme": "kakakra",
+   "level": "a2",
+   "week": 6,
+   "order": 5,
+   "twi": "Ɔyɛ komm",
+   "english": "Quiet",
+   "file": "a2/w6/05-quiet.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 2,
+   "order": 1,
+   "twi": "Kyekyere",
+   "english": "Tie / Fasten",
+   "file": "rl/w2/01-tie-fasten.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 2,
+   "order": 2,
+   "twi": "Kyekye",
+   "english": "Catch / Arrest",
+   "file": "rl/w2/02-catch-arrest.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 2,
+   "order": 3,
+   "twi": "Kyerɛ",
+   "english": "Show / Teach",
+   "file": "rl/w2/03-show-teach.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 2,
+   "order": 4,
+   "twi": "Kyekyɛ",
+   "english": "Share",
+   "file": "rl/w2/04-share.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 2,
+   "order": 5,
+   "twi": "Kyini",
+   "english": "Hate / Dislike",
+   "file": "rl/w2/05-hate-dislike.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 2,
+   "order": 6,
+   "twi": "Kyerɛkyerɛ",
+   "english": "Teach / Explain",
+   "file": "rl/w2/06-teach-explain.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 2,
+   "order": 7,
+   "twi": "Kyekyem",
+   "english": "Portion / Divide",
+   "file": "rl/w2/07-portion-divide.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 1,
+   "twi": "Gyidie",
+   "english": "Faith / Belief",
+   "file": "rl/w3/01-faith-belief.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 2,
+   "twi": "Gya",
+   "english": "Fire",
+   "file": "rl/w3/02-fire.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 3,
+   "twi": "Gyata",
+   "english": "Lion",
+   "file": "rl/w3/03-lion.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 4,
+   "twi": "Gyina",
+   "english": "Stand",
+   "file": "rl/w3/04-stand.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 5,
+   "twi": "Gyinabea",
+   "english": "Place / position / location where one stands",
+   "file": "rl/w3/05-place-position-location-where-one-stands.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 6,
+   "twi": "Gye",
+   "english": "Receive / Accept / Take",
+   "file": "rl/w3/06-receive-accept-take.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 7,
+   "twi": "Gyidiifoɔ",
+   "english": "Believers (people who have faith)",
+   "file": "rl/w3/07-believers-people-who-have-faith.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 3,
+   "order": 8,
+   "twi": "Gyae",
+   "english": "Stop / Leave it",
+   "file": "rl/w3/08-stop-leave-it.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 1,
+   "twi": "Hwɛ",
+   "english": "To look / to watch",
+   "file": "rl/w4/01-to-look-to-watch.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 2,
+   "twi": "Hwehwɛ",
+   "english": "To search / to look for carefully",
+   "file": "rl/w4/02-to-search-to-look-for-carefully.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 3,
+   "twi": "Hwɛso",
+   "english": "To supervise / to monitor",
+   "file": "rl/w4/03-to-supervise-to-monitor.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 4,
+   "twi": "Hwehwɛmu",
+   "english": "Investigation / examination",
+   "file": "rl/w4/04-investigation-examination.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 5,
+   "twi": "Hwɛyie",
+   "english": "Be careful / good care",
+   "file": "rl/w4/05-be-careful-good-care.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 6,
+   "twi": "Hwɛfoɔ",
+   "english": "Caretaker / watcher",
+   "file": "rl/w4/06-caretaker-watcher.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 7,
+   "twi": "Hwam",
+   "english": "To smell or perceive a scent",
+   "file": "rl/w4/07-to-smell-or-perceive-a-scent.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 4,
+   "order": 8,
+   "twi": "Hwɛadeɛ",
+   "english": "Something to look at (a sight / spectacle)",
+   "file": "rl/w4/08-something-to-look-at-a-sight-spectacle.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 5,
+   "order": 1,
+   "twi": "Hwɛ wo ho so yie",
+   "english": "Take care of yourself",
+   "file": "rl/w5/01-take-care-of-yourself.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 5,
+   "order": 2,
+   "twi": "Hwe adwuma no so",
+   "english": "Supervise the work",
+   "file": "rl/w5/02-supervise-the-work.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 5,
+   "order": 3,
+   "twi": "Hwɛ fie no so yie",
+   "english": "Take care of the house",
+   "file": "rl/w5/03-take-care-of-the-house.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 5,
+   "order": 4,
+   "twi": "Hwe ne so",
+   "english": "Keep watch over him/her",
+   "file": "rl/w5/04-keep-watch-over-him-her.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 5,
+   "order": 5,
+   "twi": "Hwe kwan so",
+   "english": "Keep watch on the road",
+   "file": "rl/w5/05-keep-watch-on-the-road.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 5,
+   "order": 6,
+   "twi": "Hwehwe mu",
+   "english": "Investigate / search inside",
+   "file": "rl/w5/06-investigate-search-inside.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 6,
+   "order": 1,
+   "twi": "Wo ho te sɛn?",
+   "english": "How are you?",
+   "file": "rl/w6/01-how-are-you.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 6,
+   "order": 2,
+   "twi": "Wokɔ he?",
+   "english": "Where are you going?",
+   "file": "rl/w6/02-where-are-you-going.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 6,
+   "order": 3,
+   "twi": "Wopɛ sɛn?",
+   "english": "How much do you want?",
+   "file": "rl/w6/03-how-much-do-you-want.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 6,
+   "order": 4,
+   "twi": "W'adidi?",
+   "english": "Have you eaten?",
+   "file": "rl/w6/04-have-you-eaten.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 6,
+   "order": 5,
+   "twi": "Woakyɛ!",
+   "english": "You're late",
+   "file": "rl/w6/05-you-re-late.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 6,
+   "order": 6,
+   "twi": "Merekɔ adwuma",
+   "english": "I'm going to work",
+   "file": "rl/w6/06-i-m-going-to-work.mp3"
+  },
+  {
+   "programme": "refinement",
+   "level": "rl",
+   "week": 6,
+   "order": 7,
+   "twi": "M'abrɛ",
+   "english": "I'm tired",
+   "file": "rl/w6/07-i-m-tired.mp3"
+  }
+ ]
+}
